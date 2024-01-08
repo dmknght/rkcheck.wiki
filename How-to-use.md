@@ -38,4 +38,30 @@ Or if you want to scan all running processes, run
 $ rkscanmal --scan-mem
 ```
 
-Root privilege is required to scan root's processes or files / directories ;)
+Root privilege is required to scan root's processes or files / directories ;). You can run scan files and memories with 1 command
+```
+$ rkscanmal --scan-procs <pid 1> <pid 2> --scan-files <file 1> <dir 2>
+```
+or
+```
+$ rkscanmal --scan-mem --scan-files <file 1> <dir 2>
+```
+
+# Scan with external signatures
+## Use ClamAV's signatures
+- Option `--use-clamdb` is a quick option to tell the tool use ClamAV's signature at `/var/lib/clamav/`. Use must run `$ sudo freshclam` to download databases. Please note that the database of ClamAV is huge. LibClamAV requires about 1.2Gb RAM to load all signatures.
+```
+$ rkcheck --scan-procs <pid> --scan-files <file or dir> --use-clamdb
+```
+- If you want to use custom databases of ClamAV, use `--path-clamdb <path to your signature>`. This option support both file and directory. This example bellow is as same as `--use-clamdb`
+```
+$ rkcheck --scan-files /usr/bin/ --path-clamdb /var/lib/clamav/
+```
+- Or a custom signature
+```
+$ rkcheck --scan-mem --path-clamdb /home/user/development/custom_rule.ldb
+```
+## Use Yara's rules
+- You can use `path-yaradb`. It's similar to `--path-clamdb`. However, this option doesn't support using a directory. I might change this in the future :')
+## Use external variables
+- My tool provides some external variables during process scan for heuristic detection. It might be changed so I'll update in the future ;).
