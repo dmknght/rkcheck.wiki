@@ -4,7 +4,8 @@
 - There are some libraries that might be required when build like `libssl-dev`, `libmagic-dev`,... I don't have the full list of libraries for now.
 
 ## Runtime dependencies
-- On Debian-based distro, `libyara9` and `libclamav11`. It's recommended to have `clamav-freshclam` if you want to use ClamAV's database
+- On Debian-based distro, `libyara9` and `libclamav11`.
+- It's recommended to have `clamav-freshclam` if you want to use ClamAV's database.
 
 # Build
 1. Download or clone this project
