@@ -10,9 +10,10 @@ Engine options:
  --path-yaradb  <file>         Set custom Yara's rules
 
 Scan options:
+Scan options:
  --scan-files  <file1 file2>  Scan files and dirs
- --scan-procs  <pid1 pid2>    Scan processes. Skip if --all-procs is used
- --scan-mem                   Scan all running proccesses
+ --scan-procs                 Scan all running processes
+ --scan-procs  <pid1 pid2>    Scan processes by given PIDs
 ```
 # Run basic scan
 ## To scan files or directories
@@ -33,9 +34,9 @@ Example:
 ```
 $ rkscanmal --scan-procs 12 34567
 ```
-Or if you want to scan all running processes, run
+Or if you want to scan all running processes, simply run
 ```
-$ rkscanmal --scan-mem
+$ rkscanmal --scan-procs
 ```
 
 Root privilege is required to scan root's processes or files / directories ;). You can run scan files and memories with 1 command
