@@ -15,7 +15,7 @@ Scan options:
  --scan-mem                   Scan all running proccesses
 ```
 # Run basic scan
-- To scan files or directories
+## To scan files or directories
 ```
 $ rkscanmal --scan-files <path_to_file_1> <path_to_file_2>
 ```
@@ -25,7 +25,7 @@ Example:
 $ rkscanmal --scan-files /usr/bin/ls /home/myuser
 ```
 
-- To scan processes:
+## To scan processes:
 ```
 $ rkscanmal --scan-procs <pid 1> <pid 2>
 ```
@@ -33,3 +33,9 @@ Example:
 ```
 $ rkscanmal --scan-procs 12 34567
 ```
+Or if you want to scan all running processes, run
+```
+$ rkscanmal --scan-mem
+```
+
+Root privilege is required to scan root's processes or files / directories ;)
