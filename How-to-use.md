@@ -62,7 +62,7 @@ $ rkcheck --scan-files /usr/bin/ --path-clamdb /var/lib/clamav/
 $ rkcheck --scan-mem --path-clamdb /home/user/development/custom_rule.ldb
 ```
 ## Use Yara's rules
-- You can use `path-yaradb`. It's similar to `--path-clamdb`. However, this option doesn't support using a directory. I might change this in the future :')
+- You can use `--path-yaradb`. It's similar to `--path-clamdb`.
 ## Use external variables for Yara rule.
 - My tool provides some external variables during process scan for heuristic detection. It might be changed so I'll update in the future ;).
 
