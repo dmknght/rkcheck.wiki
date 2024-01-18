@@ -8,7 +8,6 @@
 |Rule syntax, False positives, False negatives| Yara's CI|
 
 - Scan flags are set by default. There's no options for user to modify it (for now)
-- By default, ClamAV's modules like parse PE, ELF are disabled. It will be enabled if ClamAV's signatures is being used.
 
 # rkcheck scan workflow
 ## File scan
