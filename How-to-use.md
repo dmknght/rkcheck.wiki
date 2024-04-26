@@ -26,7 +26,7 @@ Example:
 $ rkscanmal --scan-files /usr/bin/ls /home/myuser
 ```
 
-## To scan processes:
+## To scan processes
 ```
 $ rkscanmal --scan-procs <pid 1> <pid 2>
 ```
