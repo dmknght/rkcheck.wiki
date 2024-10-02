@@ -1,14 +1,3 @@
-# rkcheck's features
-|Feature|Engine|
-|-|-|
-|File parser, unpack, decompression| LibClamAV |
-|File scan | LibClamAV, LibYara|
-|Memory Scan| LibClamAV (fully support Clam's signatures), LibYara|
-|Heuristic process check | LibYara |
-|Rule syntax, False positives, False negatives| Yara's CI|
-
-- Scan flags are set by default. There's no options for user to modify it (for now)
-
 # rkcheck scan workflow
 ## File scan
 1. Access the file using ClamAV engine. ClamAV will parse / decompress file and give file descriptor
