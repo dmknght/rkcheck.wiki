@@ -27,7 +27,7 @@ There are some rootkit types in Linux:
 2. Kernel-land rootkit, use Linux Kernel Module
 3. Kernel-land rootkit, use eBPF
 
-Current version of rkcheck has no mechanism to detect them. However, in theory it's possible to defeat the LD Preload stuff with static compile. Current LibClam version on Debian doesn't provide static library of ClamAV so it's impossible to build a version that can bypass LD Preload hook.
+From 0.5.0, `rkscanmal` included hook detection from https://github.com/mempodippy/detect_preload/ to detect LD_PRELOAD rootkits.
 
 The kernel-land rootkit requires better mechanism to get fingerprints of modules. I would like to research more in the future.
 
