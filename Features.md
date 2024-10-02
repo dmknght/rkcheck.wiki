@@ -1,4 +1,3 @@
-# Overview
 rkcheck provides the tool name `rkscanmal` that can:
 1. Scan files
 2. Scan process's memory
